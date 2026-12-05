@@ -1,1 +1,1 @@
-{"name":"homecore-homekit-fixture","private":true,"devDependencies":{"@homebridge/hap-nodejs":"2.3.0"}}
+{"name":"homecore-homekit-fixture","private":true,"devDependencies":{"@homebridge/hap-nodejs":"2.3.1"}}
